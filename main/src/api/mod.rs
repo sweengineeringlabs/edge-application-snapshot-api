@@ -9,5 +9,6 @@ pub use snapshot::SnapshotLoadRequest;
 pub use snapshot::SnapshotLoadResponse;
 pub use snapshot::SnapshotSaveRequest;
 pub use snapshot::SnapshotStore;
+pub use snapshot::SnapshotSvc;
 pub use snapshot::SnapshotVersionRequest;
 pub use snapshot::SnapshotVersionResponse;

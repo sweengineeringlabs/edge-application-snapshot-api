@@ -13,4 +13,4 @@ pub use dto::{
 pub use errors::SnapshotError;
 pub use memory_snapshot_store::MemorySnapshotStore;
 pub use noop_snapshot::NoopSnapshot;
-pub use traits::{Snapshot, SnapshotStore};
+pub use traits::{Snapshot, SnapshotStore, SnapshotSvc};

@@ -24,3 +24,4 @@ pub use api::SnapshotVersionResponse;
 // move here unchanged (same symbol, same declaration site in api/).
 pub use api::Snapshot;
 pub use api::SnapshotStore;
+pub use api::SnapshotSvc;
